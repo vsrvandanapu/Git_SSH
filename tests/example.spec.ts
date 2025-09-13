@@ -5,6 +5,8 @@ test('has title', async ({ page }) => {
 
   // Expect a title "to contain" a substring.
   await expect(page).toHaveTitle(/Playwright/);
+  
+  console.log("This is 2nd push");
 });
 
 test('get started link', async ({ page }) => {
